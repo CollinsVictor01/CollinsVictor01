@@ -35,7 +35,7 @@ I enjoy building practical cybersecurity project that demonstrate real-world ski
 ### Cybersecurity Tools
 - Nmap
 - Wireshark
-- Burp sprite
+- Burp site
 - Splunk
 - Metasploit
 - Git
