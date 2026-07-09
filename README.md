@@ -16,7 +16,8 @@ I enjoy building practical cybersecurity project that demonstrate real-world ski
 
 ## Projects 
 | Projects | Description | Repository |
-| OSINT Investigaation | Conducted an OSINT investigation on a target organization | Coming soon |
+| --- | | --- | --- |
+| OSINT Investigation | Conducted an OSINT investigation on a target organization | Coming soon |
 | Log Analysis | Analysis IIS and Windows Event Logs to identify attacks | Coming soon |
 
 ## Skills 
